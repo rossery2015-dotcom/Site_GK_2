@@ -1,0 +1,382 @@
+/* Background container */
+.background {
+  position: relative;
+  width: 1367px;
+  height: 680px;
+  background: #F4F6FB;
+  margin: 0 auto;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* Main blue card - Link */
+.mainCard {
+  position: absolute;
+  left: 23.5px;
+  right: 699.5px;
+  top: 0px;
+  bottom: 392px;
+  background: #007BFB;
+  border-radius: 24px;
+}
+
+/* Main title */
+.mainTitle {
+  position: absolute;
+  width: 437.45px;
+  height: 36px;
+  left: 32px;
+  top: 32px;
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 36px;
+  display: flex;
+  align-items: center;
+  letter-spacing: -0.48px;
+  color: #FFFFFF;
+}
+
+/* Main subtitle */
+.mainSubtitle {
+  position: absolute;
+  width: 250.81px;
+  height: 20px;
+  left: 32px;
+  top: 84px;
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  display: flex;
+  align-items: center;
+  letter-spacing: -0.14px;
+  color: rgba(255, 255, 255, 0.64);
+}
+
+/* Timer section */
+.timerSection {
+  position: absolute;
+  left: 32px;
+  top: 120px;
+}
+
+.timerLabel {
+  position: absolute;
+  width: 86.26px;
+  height: 35.5px;
+  left: 0px;
+  top: 0px;
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  display: flex;
+  align-items: center;
+  letter-spacing: -0.14px;
+  color: #99CAFD;
+}
+
+.timer {
+  position: relative;
+  width: 100%;
+  height: 32px;
+}
+
+/* Time blocks - абсолютное позиционирование как в Figma */
+.timeBlock {
+  position: absolute;
+  width: 28px;
+  height: 32px;
+  top: calc(50% - 32px/2 - 6px);
+}
+
+.timeBlock:nth-child(1) {
+  left: 142.06px;
+}
+
+.timeBlock:nth-child(3) {
+  left: 206.38px;
+}
+
+.timeBlock:nth-child(5) {
+  left: 270.74px;
+}
+
+.timeBlock:nth-child(7) {
+  left: 335.06px;
+}
+
+.timeNumber {
+  position: absolute;
+  left: 50%;
+  top: 0px;
+  transform: translateX(-50%);
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 20px;
+  display: flex;
+  align-items: center;
+  letter-spacing: -0.2px;
+  color: #FFFFFF;
+}
+
+.timeLabel {
+  position: absolute;
+  left: 50%;
+  top: 20px;
+  transform: translateX(-50%);
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 11px;
+  line-height: 12px;
+  display: flex;
+  align-items: center;
+  letter-spacing: -0.055px;
+  color: #99CAFD;
+  white-space: nowrap;
+}
+
+.timeSeparator {
+  position: absolute;
+  width: 4.69px;
+  height: 24px;
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 24px;
+  display: flex;
+  align-items: center;
+  letter-spacing: -0.3px;
+  color: #FFFFFF;
+  top: 126px;
+}
+
+.timeSeparator:nth-child(2) {
+  left: 186.06px;
+}
+
+.timeSeparator:nth-child(4) {
+  left: 250.42px;
+}
+
+.timeSeparator:nth-child(6) {
+  left: 314.74px;
+}
+
+/* Decorative circle overlay */
+.decorativeCircle {
+  position: absolute;
+  width: 120px;
+  height: 96px;
+  right: 0px;
+  bottom: 32px;
+  background: rgba(51, 149, 252, 0.48);
+  border-radius: 96px 0px 0px 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.decorativeCircle svg {
+  position: absolute;
+  width: 66px;
+  height: 50px;
+  left: calc(50% - 66px/2 - 11px);
+  top: calc(50% - 50px/2);
+}
+
+/* Details button */
+.detailsButton {
+  position: absolute;
+  width: 119.77px;
+  height: 40px;
+  left: 32px;
+  bottom: 32px;
+  background: #FFFFFF;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.detailsButton span {
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 14px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  letter-spacing: -0.07px;
+  color: #007BFB;
+}
+
+/* Small cards */
+.card {
+  position: absolute;
+  width: 306px;
+  height: 288px;
+  background: #FFFFFF;
+  border-radius: 24px;
+}
+
+.firstCard {
+  left: 23px;
+  right: 1038px;
+  top: 320px;
+  bottom: 72px;
+}
+
+.secondCard {
+  left: 361.5px;
+  right: 699.5px;
+  top: 320px;
+  bottom: 72px;
+}
+
+.cardIcon {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  left: 32px;
+  bottom: 32px;
+  background: #F4F6FB;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardContent {
+  position: absolute;
+  left: 32px;
+  top: 31.5px;
+  right: 32px;
+}
+
+.cardTitle {
+  width: 133.57px;
+  height: 97px;
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 24px;
+  display: flex;
+  align-items: center;
+  letter-spacing: -0.3px;
+  color: #282D3C;
+  margin-bottom: 16px;
+}
+
+.cardSubtitle {
+  width: 174.2px;
+  height: 18px;
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  display: flex;
+  align-items: center;
+  letter-spacing: -0.14px;
+  color: #8C94A8;
+}
+
+/* Large card on the right */
+.largeCard {
+  position: absolute;
+  left: 699.5px;
+  right: 23.5px;
+  top: 0px;
+  bottom: 72px;
+  background: #FFFFFF;
+  border-radius: 24px;
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 644 608"><rect width="644" height="608" fill="%23E5E5E5"/></svg>');
+  background-size: cover;
+  background-position: center;
+}
+
+.largeCardContent {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.largeCardButton {
+  position: absolute;
+  width: 119.77px;
+  height: 40px;
+  left: 32px;
+  bottom: 32px;
+  background: #F4F6FB;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.largeCardButton span {
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 14px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  letter-spacing: -0.07px;
+  color: #007BFB;
+}
+
+/* Slide indicators */
+.slideIndicators {
+  position: absolute;
+  width: 120px;
+  height: 24px;
+  left: calc(50% - 120px/2 + 214px);
+  bottom: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.indicator {
+  border-radius: 2px;
+  background: radial-gradient(70.71% 70.71% at 50% 50%, rgba(255, 255, 255, 0.48) 0%, rgba(255, 255, 255, 0.48) 17.86%, rgba(255, 255, 255, 0) 17.86%);
+}
+
+.indicator.small {
+  width: 7.92px;
+  height: 7.92px;
+}
+
+.indicator.medium {
+  width: 15.81px;
+  height: 15.81px;
+}
+
+.indicator.large {
+  width: 23.97px;
+  height: 23.97px;
+}
+
+.indicator.active {
+  background: radial-gradient(70.71% 70.71% at 50% 50%, #FFFFFF 0%, #FFFFFF 8.91%, rgba(255, 255, 255, 0) 8.91%);
+}
